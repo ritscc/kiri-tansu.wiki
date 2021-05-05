@@ -8,4 +8,6 @@
     - デフォルト認証切り替え
     - LDAP認証切り替え
 
+https://miro.com/app/board/o9J_lGHMILs=/
+
 
